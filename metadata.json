@@ -1,0 +1,5 @@
+{
+  "name": "MedicareReport",
+  "description": "AI-powered Medical Report Generation Assistant for radiologists and clinicians. Analyzes diagnostic images, lab results, and patient data to generate structured clinical reports.",
+  "requestFramePermissions": []
+}
